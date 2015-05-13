@@ -1,6 +1,6 @@
 Welcome to the techcorridorio.github.io wiki!
 
-# How to Get Involved
+### How to Get Involved
 
 * [Follow us on Twitter](https://twitter.com/techcorridorio)
 * [Join our Slack Channel](https://docs.google.com/forms/d/1d9schVg7ENJ0CaHvzvuITW0_vt4q77CwqCGl5vh5sHM/viewform)
