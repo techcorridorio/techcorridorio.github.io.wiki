@@ -19,14 +19,11 @@ Links from the Meetup:
 * https://github.com/Flipboard/react-canvas
 * http://tweene.com/	
 * http://www.plugshare.com/	
-* http://plugshare.com
 * https://github.com/benjaminoakes/opal_example	
 * https://gwn-ws.com/demos/webrtc/
 * https://github.com/EricssonResearch/Bowser	
 * http://i.stack.imgur.com/Bzawb.gif
 * http://eisenbergeffect.bluespire.com/joining-microsoft/	
 * https://egghead.io/courses/learn-es6-ecmascript-2015	
-* http://egghead.io
 * http://experiments.mostafa.io/public/ffbpann/	
-* http://experiments.mostafa.io
 * https://github.com/chaos986/gwnws_webrtc
