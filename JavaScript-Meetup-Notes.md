@@ -23,7 +23,7 @@ Links from the Meetup:
 * https://github.com/benjaminoakes/opal_example	
 * https://gwn-ws.com/demos/webrtc/
 * https://github.com/EricssonResearch/Bowser	
-* http://i.stack.imgur.com/Bzawb.gif (60KB)
+* http://i.stack.imgur.com/Bzawb.gif
 * http://eisenbergeffect.bluespire.com/joining-microsoft/	
 * https://egghead.io/courses/learn-es6-ecmascript-2015	
 * http://egghead.io
