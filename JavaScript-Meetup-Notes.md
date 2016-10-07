@@ -2,28 +2,28 @@
 
 Links from the Meetup:
 
-* http://reactivex.io/
-* https://github.com/Lasagne/Lasagne	
-* https://en.wikipedia.org/wiki/Convolutional_neural_network
-* https://blog.swiftkey.com/swiftkey-debuts-worlds-first-smartphone-keyboard-powered-by-neural-networks/	
-* http://jster.net/library/lostorage-js
-* https://github.com/elcuervo/lodis	
-* https://github.com/gsklee/ngStorage	
-* https://angular.io/	
-* https://github.com/greensock/GreenSock-JS	
-* http://www.greensock.com
-* http://snapsvg.io/
-* https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/	
-* http://visjs.org/
-* http://engineering.flipboard.com/2015/02/mobile-web/
-* https://github.com/Flipboard/react-canvas
-* http://tweene.com/	
-* http://www.plugshare.com/	
-* https://github.com/benjaminoakes/opal_example	
-* https://gwn-ws.com/demos/webrtc/
-* https://github.com/EricssonResearch/Bowser	
-* http://i.stack.imgur.com/Bzawb.gif
-* http://eisenbergeffect.bluespire.com/joining-microsoft/	
-* https://egghead.io/courses/learn-es6-ecmascript-2015	
-* http://experiments.mostafa.io/public/ffbpann/	
-* https://github.com/chaos986/gwnws_webrtc
+* [ReactiveX](http://reactivex.io/)
+* [GitHub - Lasagne/Lasagne: Lightweight library to build and train neural networks in Theano](https://github.com/Lasagne/Lasagne)
+* [Convolutional neural network - Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+* [SwiftKey debuts world's first smartphone keyboard powered by Neural Networks - SwiftKey Blog](https://blog.swiftkey.com/swiftkey-debuts-worlds-first-smartphone-keyboard-powered-by-neural-networks/)
+* [loStorage.js - JSter Javascript Catalog](http://jster.net/library/lostorage-js)
+* [GitHub - elcuervo/lodis: LOcal Dictionary Server](https://github.com/elcuervo/lodis)
+* [GitHub - gsklee/ngStorage: localStorage and sessionStorage done right for AngularJS.](https://github.com/gsklee/ngStorage)
+* [One framework. - Angular](https://angular.io/)
+* [GitHub - greensock/GreenSock-JS: Public repository for GreenSock's JavaScript libraries like GSAP. See http://www.greensock.com](https://github.com/greensock/GreenSock-JS)
+* [GreenSock | Homepage](http://www.greensock.com)
+* [Snap.svg - Home](http://snapsvg.io/)
+* [Weighing SVG Animation Techniques (with Benchmarks) | CSS-Tricks](https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/)
+* [vis.js - A dynamic, browser based visualization library.](http://visjs.org/)
+* [60fps on the mobile web — Flipboard Engineering](http://engineering.flipboard.com/2015/02/mobile-web/)
+* [GitHub - Flipboard/react-canvas: High performance <canvas> rendering for React components](https://github.com/Flipboard/react-canvas)
+* [Tweene :: JavaScript Animation Proxy](http://tweene.com/)
+* [PlugShare - EV Charging Station Map - Find a place to charge your car!](http://www.plugshare.com/)
+* [GitHub - benjaminoakes/opal_example: Just a little example of compiling Opal to a single JavaScript file.  Docker container and Guard included.](https://github.com/benjaminoakes/opal_example)
+* [Screen Sharing using RTCMultiConnection](https://gwn-ws.com/demos/webrtc/)
+* [GitHub - EricssonResearch/bowser: A WebRTC browser for iOS developed in the open](https://github.com/EricssonResearch/Bowser)
+* [[Comic] Add number to another number in JavaScript](http://i.stack.imgur.com/Bzawb.gif)
+* [Joining Microsoft](http://eisenbergeffect.bluespire.com/joining-microsoft/)
+* [Learn ES6 (ECMAScript 2015)    - Course by @johnlindquist  @eggheadio](https://egghead.io/courses/learn-es6-ecmascript-2015)
+* [Interactive visualization of artificial neural networks](http://experiments.mostafa.io/public/ffbpann/)
+* [GitHub - chaos986/gwnws_webrtc: WebRTC demos for meetups](https://github.com/chaos986/gwnws_webrtc)
