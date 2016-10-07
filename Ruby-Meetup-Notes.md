@@ -1,0 +1,27 @@
+## 2016-10-06
+
+Links from the meetup.
+
+* [TechCorridor.io Jobs](http://jobs.techcorridor.io/)
+* [GitHub - techcorridorio/jobs.techcorridor.io: Holding place for a public jobs site for Iowa's Tech Corridor](https://github.com/techcorridorio/jobs.techcorridor.io)
+* [Protocol Buffers   |  Google Developers](https://developers.google.com/protocol-buffers/)
+* [beefcake | RubyGems.org | your community gem host](https://rubygems.org/gems/beefcake)
+* [habitat/components/builder-protocol at master · habitat-sh/habitat · GitHub](https://github.com/habitat-sh/habitat/tree/master/components/builder-protocol)
+* [GraphQL | A query language for your API](http://graphql.org/)
+* [graphql | RubyGems.org | your community gem host](https://rubygems.org/gems/graphql)
+* [nolearn 0.6.0 : Python Package Index](https://pypi.python.org/pypi/nolearn)
+* [GitHub - Lasagne/Lasagne: Lightweight library to build and train neural networks in Theano](https://github.com/Lasagne/Lasagne)
+* [Nothing but the Soylent: We’re trying 1 full week of the meal substitute | Ars Technica](http://arstechnica.com/gadgets/2013/08/nothing-but-the-soylent-were-trying-1-full-week-of-the-meal-substitute/)
+* [Soylent CEO charged over illegal shipping container his neighbors hate | Ars Technica](http://arstechnica.com/tech-policy/2016/07/soylent-ceo-charged-over-illegal-shipping-container-his-neighbors-hate/)
+* [How it feels to learn JavaScript in 2016](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.ub65wwadc)
+* [Google Reader joins graveyard of dead Google products](http://www.slate.com/articles/technology/map_of_the_week/2013/03/google_reader_joins_graveyard_of_dead_google_products.html)
+* [SproutCore](http://sproutcore.com/)
+* [Ember.js - A framework for creating ambitious web applications.](http://emberjs.com/)
+* [Bitovi.com | Longevity (or Lack Thereof) in JavaScript Frameworks](http://blog.bitovi.com/longevity-or-lack-thereof-in-javascript-frameworks/)
+* [Vanilla JS](http://vanilla-js.com/)
+* [Zepto.js: the aerogel-weight jQuery-compatible JavaScript library](http://zeptojs.com/)
+* [[Comic] How to choose the right JavaScript framework](https://huynq.net/how-to-choose-the-right-javascript-framework/)
+* [GitHub - turbolinks/turbolinks: Turbolinks makes navigating your web application faster](https://github.com/turbolinks/turbolinks)
+* [Under the Radar #14: Linux Servers for App Developers - Relay FM](https://www.relay.fm/radar/14)
+* [Giles Bowkett: Let The Asset Pipeline Die](http://gilesbowkett.blogspot.com/2016/10/let-asset-pipeline-die.html)
+* [254 RR Building/Scaling a Rails SaaS App with Derrick Reimer](https://devchat.tv/ruby-rogues/254-rr-buildingscaling-a-rails-saas-app-with-derrick-reimer)
