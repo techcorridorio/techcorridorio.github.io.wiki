@@ -2,17 +2,15 @@
 
 Links from the meetup:
 
-* http://materializecss.com/
-* https://ivanceras.github.io/spongedown/
-* https://github.com/benjaminoakes/markdo/blob/master/lib/markdo/browser/navigation_view.rb
-* https://travis-ci.org/benjaminoakes/markdo
-* http://www.graphvizrepl.com/
-* http://www.graphvizrepl.com/icruby
-* http://www.graphviz.org/
-* http://blog.bigbinary.com/2016/11/02/ruby-2-4-introduces-enumerable-sum.html
-* http://prairiecode.amegala.com/
-* http://semantic-ui.com/
-
+* [Documentation - Materialize](http://materializecss.com/)
+* [Spongedown - md to html with svg support](https://ivanceras.github.io/spongedown/)
+* [markdo/navigation_view.rb at master · benjaminoakes/markdo · GitHub](https://github.com/benjaminoakes/markdo/blob/master/lib/markdo/browser/navigation_view.rb)
+* [Building Opal and pushing to GitHub Pages in Travis CI](https://travis-ci.org/benjaminoakes/markdo)
+* [GraphViz REPL](http://www.graphvizrepl.com/)
+* [GraphViz](http://www.graphviz.org/)
+* [Ruby 2.4 implements Enumerable#sum | BigBinary Blog](http://blog.bigbinary.com/2016/11/02/ruby-2-4-introduces-enumerable-sum.html)
+* [Prairie.Code() - Home Page](http://prairiecode.amegala.com/)
+* [Semantic UI](http://semantic-ui.com/)
 
 ## 2016-10-06
 
