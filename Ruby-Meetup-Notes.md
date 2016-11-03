@@ -9,7 +9,7 @@ Links from the meetup:
 * http://www.graphvizrepl.com/
 * http://www.graphvizrepl.com/icruby
 * http://www.graphviz.org/
-* blog.bigbinary.com/2016/11/02/ruby-2-4-introduces-enumerable-sum.html
+* http://blog.bigbinary.com/2016/11/02/ruby-2-4-introduces-enumerable-sum.html
 * http://prairiecode.amegala.com/
 * http://semantic-ui.com/
 
