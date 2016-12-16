@@ -1,3 +1,19 @@
+## 2016-12-16
+
+Links from the Meetup:
+
+* https://github.com/calebboyd/xbin
+* https://calebboyd.github.io/xbin/
+* https://github.com/spirit-js/spirit-router
+* https://javascript30.com/
+* https://medium.com/@hnry/why-spirit-2990a65ff89f#.f8utww1i1
+* https://github.com/telepharm/dsmjs
+* https://github.com/telepharm/router.middleware
+* https://github.com/facebookincubator/create-react-app
+* https://medium.com/@kitze/configure-create-react-app-without-ejecting-d8450e96196a
+* https://www.decosoftware.com/
+* http://sam.js.org/
+
 ## 2016-09-15
 
 Links from the Meetup:
