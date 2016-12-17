@@ -13,6 +13,9 @@ Links from the Meetup:
 * https://medium.com/@kitze/configure-create-react-app-without-ejecting-d8450e96196a
 * https://www.decosoftware.com/
 * http://sam.js.org/
+* http://koajs.com/
+* http://swagger.io/
+* https://www.destroyallsoftware.com/screencasts
 
 ## 2016-09-15
 
