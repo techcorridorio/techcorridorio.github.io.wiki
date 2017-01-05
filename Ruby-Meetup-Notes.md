@@ -1,3 +1,35 @@
+## 2017-01-05
+
+Links from the meetup:
+
+* https://pragprog.com/book/btlang/seven-languages-in-seven-weeks
+* https://www.techempower.com/benchmarks/
+* http://www.lua.org/docs.html
+* https://www.nginx.com/resources/wiki/modules/lua/
+* https://redis.io/commands/eval
+* http://alexeyvishnevsky.com/?p=248
+* https://github.com/cesanta/v7
+* https://github.com/svaarala/duktape
+* https://itch.io/
+* http://leafo.net/lapis/
+* https://luarocks.org/
+* https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks
+* https://en.wikipedia.org/wiki/Prolog
+* https://en.wikipedia.org/wiki/Erlang_(programming_language)
+* http://elixir-lang.org/
+* http://www.phoenixframework.org/
+* http://conferences.oreilly.com/fluent/fl-ca
+* https://www.ejabberd.im/
+* https://stackshare.io/slack/slack
+* https://en.wikipedia.org/wiki/Clojure
+* https://en.wikipedia.org/wiki/Scala_(programming_language)
+* https://en.wikipedia.org/wiki/Java_bytecode
+* http://www.sinatrarb.com/
+* DO NOT USE: https://github.com/activerecord-hackery/squeel
+* https://github.com/rails/rails/blob/master/activerecord/lib/active_record/relation/query_methods.rb
+* https://github.com/activerecord-hackery/squeel/blob/master/lib/squeel/adapters/active_record/relation_extensions.rb
+* https://railslts.com/
+
 ## 2016-11-03
 
 Links from the meetup:
