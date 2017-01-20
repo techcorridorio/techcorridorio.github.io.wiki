@@ -18,7 +18,9 @@ Links from the meetup:
 * https://twitter.com/NeckbeardHacker/status/355700665047203840
 
 > Neckbeard Hacker @NeckbeardHacker
-> 2003: "I replaced you with a set of very small shell scripts."
+>
+> 2003: "I replaced you with a set of very small shell scripts.">
+>
 > 2013: "I replaced your scripts with a six-figure enterprise DevOps platform."
 
 ## 2016-12-16
