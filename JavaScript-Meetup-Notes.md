@@ -1,3 +1,26 @@
+## 2017-01-19
+
+Links from the meetup:
+
+* http://bourbon.io/
+* https://github.com/ingress/core by @calebboyd
+* http://www.sinatrarb.com/
+* https://jax-rs-spec.java.net/
+* http://stackoverflow.com/questions/130794/what-is-dependency-injection#140655
+* https://aws.amazon.com/rds/aurora/
+* https://aws.amazon.com/redshift/
+* "Computer Science is no more about computers than astronomy is about telescopes." - Dijkstra
+* http://csunplugged.org/
+* https://en.wikipedia.org/wiki/Linguistic_relativity
+* https://pragprog.com/book/btlang/seven-languages-in-seven-weeks
+* https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks
+* http://www.purescript.org/
+* https://twitter.com/NeckbeardHacker/status/355700665047203840
+
+> Neckbeard Hacker @NeckbeardHacker
+> 2003: "I replaced you with a set of very small shell scripts."
+> 2013: "I replaced your scripts with a six-figure enterprise DevOps platform."
+
 ## 2016-12-16
 
 Links from the Meetup:
