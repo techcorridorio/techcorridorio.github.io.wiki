@@ -1,3 +1,16 @@
+## 2017-02-02
+
+Links from the meetup:
+
+* https://hub.docker.com/r/library/postgres/tags/
+* https://docs.docker.com/compose/
+* https://kafka.apache.org/
+* http://elixir-lang.org/
+* http://rob.conery.io/
+* http://tekpub.com
+* https://bigmachine.io
+* https://gist.github.com/chrisortman/47410ec18a74a833c0ea711ed13e6acd
+
 ## 2017-01-05
 
 Links from the meetup:
