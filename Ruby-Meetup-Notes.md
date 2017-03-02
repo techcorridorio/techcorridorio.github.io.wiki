@@ -1,3 +1,21 @@
+## 2016-03-02
+
+Links from the meetup:
+
+* https://www.yourmechanic.com/
+* https://www.fiix.io/
+* https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II
+* https://www.heroku.com/
+* http://theleanstartup.com/
+* https://xkcd.com/1425/
+* https://www.railstutorial.org/book
+* https://github.com/techcorridorio/jobs.techcorridor.io
+* https://github.com/techcorridorio/job_engine
+* http://webassembly.org/
+* http://webassembly.org/demo/
+* https://github.com/Rykian/clockwork
+* https://github.com/javan/whenever
+
 ## 2017-02-02
 
 Links from the meetup:
