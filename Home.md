@@ -11,5 +11,3 @@ Welcome to the techcorridorio.github.io wiki!
 
 * [[JavaScript Meetup Notes]]
 * [[Ruby Meetup Notes]]
-
-- [ ] Testing checkbox
