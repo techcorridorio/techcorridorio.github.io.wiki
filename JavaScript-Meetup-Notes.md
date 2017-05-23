@@ -1,3 +1,14 @@
+## 2017-05-18
+
+Links from the meetup:
+
+* https://github.com/zeit/next.js
+* https://zeit.co/
+* https://preactjs.com/
+* https://github.com/developit/preact
+* https://nuxtjs.org/
+* https://github.com/theia-ide/theia
+
 ## 2017-01-19
 
 Links from the meetup:
