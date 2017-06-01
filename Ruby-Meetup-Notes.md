@@ -1,5 +1,16 @@
 ## 2017-06-01
 
+> floating point arithmetic isn’t commutative
+
+via @wolfram74
+
+```
+>> (1..10000).to_a.map { |n| (1.0/n) }.reduce { |a, e| a + e }
+=> 9.787606036044348
+>> (1..10000).to_a.reverse.map { |n| (1.0/n) }.reduce { |a, e| a + e }
+=> 9.787606036044386
+```
+
 Links from the meetup:
 
 * https://github.com/soundcloud/lhm
