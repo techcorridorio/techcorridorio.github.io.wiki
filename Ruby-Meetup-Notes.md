@@ -1,3 +1,24 @@
+## 2017-06-01
+
+Links from the meetup:
+
+* https://github.com/soundcloud/lhm
+* Find potentially empty specs for removal: `git grep --files-without-match '\<it\>' spec/`
+* https://github.com/egonSchiele/contracts.ruby
+* http://trailblazer.to/
+* https://en.wikipedia.org/wiki/Haskell_(programming_language)
+* https://en.wikipedia.org/wiki/Prolog
+* https://en.wikipedia.org/wiki/Prolog
+* https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052
+* https://twitter.com/yukihiro_matz
+* https://twitter.com/dhh
+* http://hanamirb.org/
+* vs https://github.com/elixir-ecto/ecto
+* http://developer.edmunds.com/api-documentation/vehicle/spec_model/v2/
+* https://api.github.com/users/benjaminoakes
+* https://crystal-lang.org/
+* https://github.com/kemalcr/kemal
+
 ## 2016-03-02
 
 Links from the meetup:
