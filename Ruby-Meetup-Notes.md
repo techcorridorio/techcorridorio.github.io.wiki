@@ -1,3 +1,64 @@
+## 2017-07-06
+
+### Links we discussed:
+
+* https://github.com/rails/activestorage
+* https://building.buildkite.com/5-ways-weve-improved-flakey-test-debugging-4b3cfb9f27c8
+* https://medium.com/carwow-product-engineering/using-grep-in-ruby-4062164acc89
+* https://dev.to/rob__race/27-gems-i-use-in-almost-every-project
+* https://m.patrikonrails.com/how-i-test-my-rails-applications-cf150e347a6b
+* http://www.akitaonrails.com/2017/06/28/rails-5-1-heroku-deployment-checklist-for-heroku
+
+### Access control
+
+* https://github.com/elabs/pundit
+* https://apidock.com/rails/ActiveRecord/Associations/ClassMethods/has_many
+
+`dependent: :restrict_with_error`
+
+* https://github.com/travisjeffery/timecop
+* https://github.com/airblade/paper_trail
+
+### Browsers
+
+* https://drivy.engineering/running-capybara-headless-chrome/
+* https://www.brave.com/
+
+### RailsCast:
+
+http://railscasts.com/announcements/13
+
+> GoRails - Learn Ruby on Rails with screencasts for Web Developers
+>
+> Short screencasts for developers learning Ruby on Rails. Videos to help you learn any aspect of web development.
+
+https://gorails.com/ via @jseeley
+
+### Default parameters
+
+> default parameters ruby vs python https://repl.it/JQgM  https://repl.it/JQgT
+> https://repl.it/JQgt and javascript is like ruby
+
+via @wolfram74
+
+(Python caches the default parameter, Ruby and JavaScript don't)
+
+### Links we didn't get to
+
+* http://mruby.org/releases/2017/07/04/mruby-1.3.0-released.html
+* http://blog.martinosis.com/blog/simple-functional-strong-params-in-ruby/
+* http://blog.railsapps.org/post/162623576020/learn-ruby-on-rails-updated-for-rails-51
+* http://www.practicalai.io/implementing-simple-classification-using-neural-network-in-ruby
+* https://www.schneems.com/2017/06/28/how-to-write-a-lock-free-queue/
+* https://blog.codeship.com/server-rendering-react-on-rails/
+* http://blog.honeybadger.io/replacing-regular-expressions-with-parsers/
+* https://robots.thoughtbot.com/tips-for-using-factory-girl-without-an-orm
+* http://blog.arkency.com/2017/06/what-i-learnt-today-from-reading-gems-code
+* https://hackernoon.com/the-3-tenets-of-service-objects-c936b891b3c2
+* http://www.blackbytes.info/2017/06/costs-of-metaprogramming
+* http://t-a-w.blogspot.com/2017/06/11-small-improvements-for-ruby.html (edited)
+
+
 ## 2017-06-01
 
 > floating point arithmetic isn’t commutative
