@@ -56,7 +56,7 @@ via @wolfram74
 * http://blog.arkency.com/2017/06/what-i-learnt-today-from-reading-gems-code
 * https://hackernoon.com/the-3-tenets-of-service-objects-c936b891b3c2
 * http://www.blackbytes.info/2017/06/costs-of-metaprogramming
-* http://t-a-w.blogspot.com/2017/06/11-small-improvements-for-ruby.html (edited)
+* http://t-a-w.blogspot.com/2017/06/11-small-improvements-for-ruby.html
 
 
 ## 2017-06-01
