@@ -1,3 +1,16 @@
+## 2017-08-03
+
+Discussion zero downtime migrations, Habitat.
+
+### Links we discussed:
+
+* https://kafka.apache.org/
+* https://github.com/pedro/moargration
+* https://github.com/soundcloud/lhm
+* https://www.habitat.sh/
+* https://www.youtube.com/watch?v=PivpCKEiQOQ
+* https://www.packer.io/
+
 ## 2017-07-06
 
 ### Links we discussed:
