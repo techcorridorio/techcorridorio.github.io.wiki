@@ -1,3 +1,24 @@
+## 2018-05-09
+
+* trishball said: What we use to encode/deode kinesis messages https://github.com/protobuf-ruby/beefcake
+* https://www.heroku.com/kafka
+* https://heroku.github.io/kafka-demo/
+* https://www.heroku.com/pricing
+* https://devcenter.heroku.com/articles/kafka-on-heroku
+* https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
+* https://avro.apache.org/
+* https://aws.amazon.com/lambda/
+* https://aws.amazon.com/kinesis/
+* https://developers.google.com/protocol-buffers/
+* https://www.doximity.com/developers/documentation
+* https://github.com/wolfram74/spriter_nest/blob/master/app/controllers/auths_controller.rb
+* https://github.com/wolfram74/spriter_nest/blob/master/app/models/user.rb
+* https://spriter-nest.herokuapp.com/
+* https://api.imgur.com/oauth2
+* http://s.imgur.com/images/logo-1200-630.jpg?2
+* https://blog.github.com/2018-05-01-github-pages-custom-domains-https/
+* https://github.com/speerit/tally_counter
+
 ## 2017-08-03
 
 Discussion zero downtime migrations, Habitat.
