@@ -2,6 +2,7 @@
 
 * https://www.visualstudio.com/services/live-share/
 * https://wolfram74.github.io/pitch_detection/pitchTest.html
+* https://github.com/cherow/cherow
 
 ## 2017-05-18
 
