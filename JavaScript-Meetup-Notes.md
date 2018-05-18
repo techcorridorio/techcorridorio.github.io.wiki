@@ -3,6 +3,9 @@
 * https://www.visualstudio.com/services/live-share/
 * https://wolfram74.github.io/pitch_detection/pitchTest.html
 * https://github.com/cherow/cherow
+* https://github.com/localForage/localForage
+* https://developers.google.com/web/tools/workbox/modules/workbox-strategies
+* https://github.com/developit/histore
 
 ## 2017-05-18
 
