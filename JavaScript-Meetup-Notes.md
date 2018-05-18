@@ -1,3 +1,7 @@
+## 2018-05-17
+
+* https://www.visualstudio.com/services/live-share/
+
 ## 2017-05-18
 
 Links from the meetup:
