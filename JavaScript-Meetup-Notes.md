@@ -6,6 +6,7 @@
 * https://github.com/localForage/localForage
 * https://developers.google.com/web/tools/workbox/modules/workbox-strategies
 * https://github.com/developit/histore
+* https://github.com/tycho01/typical
 
 ## 2017-05-18
 
