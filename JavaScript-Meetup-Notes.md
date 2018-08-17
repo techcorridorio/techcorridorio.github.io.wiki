@@ -6,6 +6,7 @@
   - when scanned on your phone, it automatically connects you to the wifi without having to type the password :smile:
 - https://github.com/changhuixu/canvas-animation-demos
   - https://flowerscanvas.firebaseapp.com/
+- https://github.com/sberan/exj
 
 ## 2018-05-17
 
