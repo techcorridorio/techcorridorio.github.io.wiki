@@ -1,3 +1,10 @@
+## 2018-08-16
+
+- https://github.com/bonzobavaria/node_live_midi
+- `WIFI:S:mywifi;T:WPA;P:secret;` (edited)
+  - input that here: https://benjaminoakes.github.io/qrcodejs/index-svg.html
+  - when scanned on your phone, it automatically connects you to the wifi without having to type the password :smile:
+
 ## 2018-05-17
 
 * https://www.visualstudio.com/services/live-share/
