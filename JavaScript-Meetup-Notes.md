@@ -4,6 +4,7 @@
 - `WIFI:S:mywifi;T:WPA;P:secret;` (edited)
   - input that here: https://benjaminoakes.github.io/qrcodejs/index-svg.html
   - when scanned on your phone, it automatically connects you to the wifi without having to type the password :smile:
+- https://github.com/changhuixu/canvas-animation-demos
 
 ## 2018-05-17
 
