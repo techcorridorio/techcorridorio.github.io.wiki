@@ -1,6 +1,8 @@
 ## 2018-08-16
 
 - https://github.com/bonzobavaria/node_live_midi
+  - related: http://sonic-pi.net/
+  - https://vimeo.com/132813228
 - `WIFI:S:mywifi;T:WPA;P:secret;`
   - input that here: https://benjaminoakes.github.io/qrcodejs/index-svg.html
   - when scanned on your phone, it automatically connects you to the wifi without having to type the password :smile:
