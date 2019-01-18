@@ -1,6 +1,6 @@
 ## 2019-01-18
 
-observablehq.com
+https://observablehq.com
 
 Chrome 72 for desktop is getting PWA support.  You can turn it on in Chrome 71 using chrome://flags (already enabled on Chromebooks). An example PWA: https://app.starbucks.com/
 
